@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style/style.css">
+    <title>Contato</title>
+</head>
+<body>
+    <video class="video_fundo" autoplay muted loop playsinline>
+        <source src="imagens/img_animadas/fundo_animado.mp4" type="video/mp4">
+        Seu navegador não suporta vídeos.
+    </video>
+
+    <header>
+       <h1> Contato </h1>
+    </header>
+    <div class="mensagem">
+    <p>Entre em contato comigo mandando seu feedback abaixo!</p>
+    </div>
+<div class="formulario">
+
+    <form id="formContato" action="contato.html" method="post">
+
+        <label for="nome">Nome:</label>
+        <input 
+            type="text" 
+            id="nome"
+            name="nome" 
+            required 
+            placeholder="Digite seu nome"
+        >
+
+        <label for="email">Email:</label>
+        <input 
+            type="email" 
+            id="email"
+            name="email" 
+            required 
+            placeholder="Digite seu email"
+        >
+        <p id="erroEmail"></p>
+
+        <label for="mensagem">Mensagem:</label>
+        <textarea 
+            name="mensagem" 
+            id="mensagem"
+            placeholder="Digite sua mensagem"
+            required
+        ></textarea>
+
+        <input 
+            type="submit" 
+            value="Enviar"
+        >
+
+    </form>
+
+</div>
+
+
+     <footer>
+      <a href="index.html" class="voltar">Voltar</a>
+     </footer>
+
+     <script src="script/contato.js"></script>
+</body>
+</html>
